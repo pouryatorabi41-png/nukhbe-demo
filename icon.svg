@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0B1120" />
+      <stop offset="55%" stop-color="#172554" />
+      <stop offset="100%" stop-color="#1E3A8A" />
+    </linearGradient>
+    <linearGradient id="cyanGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#22D3EE" />
+      <stop offset="100%" stop-color="#06B6D4" />
+    </linearGradient>
+    <linearGradient id="goldGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FBBF24" />
+      <stop offset="100%" stop-color="#D97706" />
+    </linearGradient>
+  </defs>
+
+  <!-- Full-bleed dark navy canvas -->
+  <rect width="512" height="512" rx="96" fill="url(#bgGrad)" />
+
+  <!-- Subtle architectural grid rings -->
+  <circle cx="256" cy="256" r="196" fill="none" stroke="#38BDF8" stroke-opacity="0.16" stroke-width="2" />
+  <circle cx="256" cy="256" r="148" fill="none" stroke="#38BDF8" stroke-opacity="0.22" stroke-width="2" stroke-dasharray="10 8" />
+
+  <!-- Geometric Persian-inspired octagon shield -->
+  <polygon
+    points="256,88 375,137 424,256 375,375 256,424 137,375 88,256 137,137"
+    fill="#0F172A"
+    fill-opacity="0.72"
+    stroke="url(#cyanGrad)"
+    stroke-width="8"
+    stroke-linejoin="round"
+  />
+
+  <!-- Inner precision diamond -->
+  <polygon
+    points="256,126 386,256 256,386 126,256"
+    fill="none"
+    stroke="url(#goldGrad)"
+    stroke-width="6"
+    stroke-opacity="0.88"
+    stroke-linejoin="round"
+  />
+
+  <!-- Neural circuit nodes -->
+  <g fill="#22D3EE">
+    <circle cx="256" cy="88" r="9" />
+    <circle cx="424" cy="256" r="9" />
+    <circle cx="256" cy="424" r="9" />
+    <circle cx="88" cy="256" r="9" />
+  </g>
+  <g fill="#FBBF24">
+    <circle cx="375" cy="137" r="7" />
+    <circle cx="375" cy="375" r="7" />
+    <circle cx="137" cy="375" r="7" />
+    <circle cx="137" cy="137" r="7" />
+  </g>
+
+  <!-- Central 4-point innovation spark -->
+  <path
+    d="M256 154 C264 218 294 248 358 256 C294 264 264 294 256 358 C248 294 218 264 154 256 C218 248 248 218 256 154 Z"
+    fill="url(#cyanGrad)"
+  />
+  <circle cx="256" cy="256" r="24" fill="url(#goldGrad)" stroke="#0B1120" stroke-width="6" />
+</svg>
