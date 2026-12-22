@@ -1,6 +1,7 @@
-const CACHE_NAME = 'nukhbe-gh-pages-v1';
+const CACHE_NAME = 'nukhbe-gh-pages-v2';
 const PRECACHE_ASSETS = [
   './index.html',
+  './assets/css/tailwind.css',
   './assets/css/app.css',
   './assets/fonts/Vazirmatn-Variable.woff2',
   './assets/js/app.js',

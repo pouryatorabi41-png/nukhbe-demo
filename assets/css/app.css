@@ -1,0 +1,260 @@
+@font-face {
+  font-family: 'Vazirmatn';
+  src: url('../fonts/Vazirmatn-Variable.woff2') format('woff2');
+  font-weight: 100 900;
+  font-style: normal;
+  font-display: swap;
+}
+
+:root {
+  --color-brand-primary: #1E3A8A;
+  --color-brand-navy: #0F172A;
+  --color-brand-accent: #06B6D4;
+  --color-brand-gold: #D97706;
+  --font-persian: 'Vazirmatn', system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Tahoma, sans-serif;
+  --font-mono-data: 'IBM Plex Mono', ui-monospace, SFMono-Regular, monospace;
+}
+
+html {
+  font-family: var(--font-persian);
+  scroll-behavior: smooth;
+  direction: rtl;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  text-rendering: optimizeLegibility;
+}
+
+body, button, input, select, textarea, svg, text {
+  font-family: var(--font-persian);
+}
+
+body {
+  overflow-x: hidden;
+  line-height: 1.75;
+}
+
+h1, h2, h3, h4 {
+  font-family: var(--font-persian);
+  text-wrap: balance;
+  letter-spacing: -0.01em;
+}
+
+.tabular-nums {
+  font-family: var(--font-persian);
+  font-variant-numeric: tabular-nums;
+  font-feature-settings: "tnum";
+}
+
+.font-mono-tabular {
+  font-family: var(--font-mono-data), var(--font-persian);
+  font-variant-numeric: tabular-nums;
+}
+
+/* Dynamic brand utilities controlled from Admin Theme Studio */
+.bg-brand-primary { background-color: var(--color-brand-primary) !important; }
+.text-brand-primary { color: var(--color-brand-primary) !important; }
+.border-brand-primary { border-color: var(--color-brand-primary) !important; }
+.bg-brand-primary\/5 { background-color: rgba(30, 58, 138, 0.05); background-color: color-mix(in srgb, var(--color-brand-primary) 5%, transparent); }
+.bg-brand-primary\/10 { background-color: rgba(30, 58, 138, 0.10); background-color: color-mix(in srgb, var(--color-brand-primary) 10%, transparent); }
+.bg-brand-primary\/12 { background-color: rgba(30, 58, 138, 0.12); background-color: color-mix(in srgb, var(--color-brand-primary) 12%, transparent); }
+.border-brand-primary\/30 { border-color: rgba(30, 58, 138, 0.30); border-color: color-mix(in srgb, var(--color-brand-primary) 30%, transparent); }
+.hover\:border-brand-primary\/45:hover { border-color: rgba(30, 58, 138, 0.45); border-color: color-mix(in srgb, var(--color-brand-primary) 45%, transparent); }
+.hover\:border-brand-primary\/50:hover { border-color: rgba(30, 58, 138, 0.50); border-color: color-mix(in srgb, var(--color-brand-primary) 50%, transparent); }
+.hover\:border-brand-primary\/60:hover { border-color: rgba(30, 58, 138, 0.60); border-color: color-mix(in srgb, var(--color-brand-primary) 60%, transparent); }
+.bg-brand-accent { background-color: var(--color-brand-accent) !important; }
+.text-brand-accent { color: var(--color-brand-accent) !important; }
+.bg-brand-gold { background-color: var(--color-brand-gold) !important; }
+.text-brand-gold { color: var(--color-brand-gold) !important; }
+
+.dark .dark\:text-brand-primary-light { color: #22D3EE; }
+
+@keyframes signalFlow {
+  0% { stroke-dashoffset: 36; }
+  100% { stroke-dashoffset: 0; }
+}
+
+@keyframes gentleFloat {
+  0%, 100% { transform: translateY(0px); }
+  50% { transform: translateY(-4px); }
+}
+
+@keyframes kenBurnsZoomIn {
+  0% { transform: scale(1) translate3d(0, 0, 0); }
+  100% { transform: scale(1.09) translate3d(-1.5%, -1%, 0); }
+}
+
+@keyframes kenBurnsZoomOut {
+  0% { transform: scale(1.09) translate3d(1%, -1%, 0); }
+  100% { transform: scale(1.01) translate3d(0, 0, 0); }
+}
+
+@keyframes kenBurnsPanRight {
+  0% { transform: scale(1.06) translate3d(-2%, 0, 0); }
+  100% { transform: scale(1.1) translate3d(2%, -1%, 0); }
+}
+
+@keyframes kenBurnsPanLeft {
+  0% { transform: scale(1.06) translate3d(2%, -1%, 0); }
+  100% { transform: scale(1.1) translate3d(-2%, 0.5%, 0); }
+}
+
+@keyframes techMarqueeRtl {
+  0% { transform: translate3d(0, 0, 0); }
+  100% { transform: translate3d(50%, 0, 0); }
+}
+
+.animate-signal-flow {
+  stroke-dasharray: 6 6;
+  animation: signalFlow 2.6s linear infinite;
+}
+
+.animate-gentle-float {
+  animation: gentleFloat 5s ease-in-out infinite;
+}
+
+.ken-burns-zoom-in { animation: kenBurnsZoomIn 8.5s ease-out forwards; will-change: transform; }
+.ken-burns-zoom-out { animation: kenBurnsZoomOut 8.5s ease-out forwards; will-change: transform; }
+.ken-burns-pan-right { animation: kenBurnsPanRight 8.5s ease-out forwards; will-change: transform; }
+.ken-burns-pan-left { animation: kenBurnsPanLeft 8.5s ease-out forwards; will-change: transform; }
+
+.animate-tech-marquee {
+  animation: techMarqueeRtl 28s linear infinite;
+  will-change: transform;
+}
+
+.animate-tech-marquee:hover {
+  animation-play-state: paused;
+}
+
+.card-spotlight {
+  position: relative;
+  isolation: isolate;
+}
+
+.card-spotlight::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  border-radius: inherit;
+  pointer-events: none;
+  opacity: 0;
+  transition: opacity 200ms cubic-bezier(0.16, 1, 0.3, 1);
+  background: radial-gradient(360px circle at var(--spot-x, 50%) var(--spot-y, 50%), rgba(6, 182, 212, 0.13), transparent 70%);
+  z-index: 0;
+}
+
+.dark .card-spotlight::before {
+  background: radial-gradient(360px circle at var(--spot-x, 50%) var(--spot-y, 50%), rgba(34, 211, 238, 0.16), transparent 70%);
+}
+
+@media (hover: hover) and (pointer: fine) {
+  .card-spotlight:hover::before {
+    opacity: 1;
+  }
+}
+
+.ease-snappy {
+  transition-timing-function: cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.line-clamp-2 {
+  display: -webkit-box;
+  -webkit-line-clamp: 2;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+}
+
+.line-clamp-3 {
+  display: -webkit-box;
+  -webkit-line-clamp: 3;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .animate-signal-flow,
+  .animate-gentle-float,
+  .ken-burns-zoom-in,
+  .ken-burns-zoom-out,
+  .ken-burns-pan-right,
+  .ken-burns-pan-left,
+  .animate-tech-marquee {
+    animation: none;
+  }
+  .card-spotlight::before {
+    display: none;
+  }
+  html {
+    scroll-behavior: auto;
+  }
+}
+
+@media print {
+  body * {
+    visibility: hidden;
+  }
+  #printable-certificate,
+  #printable-certificate *,
+  #printable-admin-report,
+  #printable-admin-report * {
+    visibility: visible;
+  }
+  #printable-certificate,
+  #printable-admin-report {
+    position: fixed;
+    inset: 0;
+    margin: 0;
+    padding: 24px;
+    box-shadow: none;
+    border-radius: 0;
+    background: white !important;
+    color: #0f172a !important;
+  }
+}
+
+/* Pro Admin Command Center utilities */
+.admin-scroll::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+.admin-scroll::-webkit-scrollbar-track {
+  background: transparent;
+}
+.admin-scroll::-webkit-scrollbar-thumb {
+  background: rgba(148, 163, 184, 0.35);
+  border-radius: 999px;
+}
+.admin-scroll::-webkit-scrollbar-thumb:hover {
+  background: rgba(148, 163, 184, 0.55);
+}
+
+.chart-tooltip {
+  position: fixed;
+  z-index: 60;
+  pointer-events: none;
+  padding: 6px 10px;
+  border-radius: 10px;
+  background: rgba(15, 23, 42, 0.96);
+  color: #f8fafc;
+  border: 1px solid rgba(56, 189, 248, 0.35);
+  font-size: 11px;
+  font-weight: 600;
+  line-height: 1.5;
+  box-shadow: 0 12px 24px -6px rgba(15, 23, 42, 0.45);
+  white-space: nowrap;
+}
+
+@keyframes adminDrawerIn {
+  from { opacity: 0.4; transform: translateX(-28px); }
+  to { opacity: 1; transform: translateX(0); }
+}
+
+.admin-drawer-enter {
+  animation: adminDrawerIn 200ms cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .admin-drawer-enter {
+    animation: none;
+  }
+}
